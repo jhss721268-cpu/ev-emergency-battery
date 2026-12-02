@@ -1,0 +1,9 @@
+{
+  "ina_address": "0x40",
+  "shunt_ohms": 0.1,
+  "capacitance_f": 10,
+  "target_voltage": 5.0,
+  "shock_gpio": 17,
+  "shock_active_level": 0,
+  "led_gpio": 27
+}
