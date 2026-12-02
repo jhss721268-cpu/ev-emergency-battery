@@ -96,7 +96,7 @@ flowchart TD
 
 ### 대시보드 프로그램
 
-[프로그램 폴더](EV_Dashboard/)에서 코드와 사용방법을 확인할 수 있으며, [프로그램 압축파일](EV_Dashboard_RaspberryPi.zip)을 내려받을 수 있습니다.
+[프로그램 폴더](https://github.com/jhss721268-cpu/ev-emergency-battery/tree/main/EV_Dashboard)에서 코드와 사용방법을 확인할 수 있으며, [프로그램 압축파일](EV_Dashboard_RaspberryPi.zip)을 내려받을 수 있습니다.
 
 센서 없이 화면을 확인하려면 프로그램 폴더에서 `python3 app.py --demo`를 실행하고 브라우저에서 `http://127.0.0.1:8080`에 접속합니다. Windows에서는 `python app.py --demo`를 사용합니다.
 
